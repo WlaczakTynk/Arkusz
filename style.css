@@ -1,0 +1,47 @@
+* {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+aside {
+    width: 20%;
+}
+.glowna {
+    display: flex;
+}
+body {
+    background-color: blanchedalmond;
+    text-align: center;
+}
+main {
+    width: 80%;
+}
+nav {
+    text-align: left;
+    margin-left: 10%;
+}
+.kolorek, .Ksztalt, .Wzor {
+    background-color: salmon;
+    margin-left: 10%;
+    padding: 10px;
+    height: 250px;
+    display: block;
+}
+button {
+    width: 26%;
+    color: white;
+    font-size: 200%;
+    background-color: crimson;
+    border: 0;
+}
+.Kolor {
+    background-color: salmon;
+}
+.wzory {
+    display: flex;
+    width: 70px;
+    padding: 5px;
+    justify-content: space-between;
+}
+.wzory img {
+    border-radius: 100%;
+}
